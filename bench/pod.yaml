@@ -6,7 +6,7 @@ metadata:
 spec:
   initContainers:
     - name: config
-      image: docker.io/mikefarah/yq:4.54.3
+      image: docker.io/mikefarah/yq:4.55.1
       securityContext:
         runAsUser: 0
       command: [sh, -c]
