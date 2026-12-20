@@ -21,7 +21,7 @@ URLS = [
     "https://v.firebog.net/hosts/Admiral.txt",
     "https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt",
     "https://v.firebog.net/hosts/Easylist.txt",
-    # "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext", # Down?
+    "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
     "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/UncheckyAds/hosts",
     "https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts",
     # - Tracking & Telemetry Lists
@@ -38,7 +38,7 @@ URLS = [
     "https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-malware.txt",
     "https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt",
     "https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts",
-    # "https://lists.cyberhost.uk/malware.txt", # Down?
+    "https://lists.cyberhost.uk/malware.txt",
     "https://malware-filter.gitlab.io/malware-filter/phishing-filter-hosts.txt",
     "https://v.firebog.net/hosts/Prigent-Malware.txt",
     "https://raw.githubusercontent.com/jarelllama/Scam-Blocklist/main/lists/wildcard_domains/scams.txt",
