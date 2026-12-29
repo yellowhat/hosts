@@ -1,5 +1,5 @@
 # Admiral, parsed and mirrored by https://firebog.net
-# Updated 23DEC26 from https://raw.githubusercontent.com/LanikSJ/ubo-filters/main/filters/getadmiral-domains.txt
+# Updated 28DEC26 from https://raw.githubusercontent.com/LanikSJ/ubo-filters/main/filters/getadmiral-domains.txt
 
 # This is sourced from an "adblock" style list which is flat-out NOT designed to work with DNS sinkholes
 # There WILL be mistakes with how this is parsed, due to how domain names are extracted and exceptions handled
@@ -226,6 +226,7 @@ cartersci.com
 carvecakes.com
 casualphysics.com
 catalogcake.com
+catalogdiscovery.com
 catschickens.com
 cattlecommittee.com
 causecherry.com
@@ -360,7 +361,6 @@ currentcollar.com
 curtaincows.com
 curvedhoney.com
 curvycry.com
-cushiondrum.com
 cutcurrent.com
 cutecalculator.com
 cutechin.com
@@ -827,6 +827,7 @@ meddleplant.com
 mediatescarf.com
 mediavine.com
 mediumshort.com
+mellowbike.com
 mellowhush.com
 melodiouschorus.com
 melodiouscomposition.com
@@ -1045,6 +1046,7 @@ pulsatingmeadow.com
 pumpedpancake.com
 pumpedpurpose.com
 punyplant.com
+puppytooth.com
 purposepipe.com
 quantumlagoon.com
 quantumshine.com
@@ -1111,7 +1113,6 @@ respectrain.com
 restfultools.com
 restrainstorm.com
 restructureinvention.com
-retrievemint.com
 rhetoricalactivity.com
 rhetoricalloss.com
 rhetoricalveil.com
@@ -1214,7 +1215,6 @@ serenesurf.com
 serenezenith.com
 serenezephyr.com
 servebom.com
-settleshoes.com
 shadeship.com
 shaggytank.com
 shakegoldfish.com
@@ -1247,7 +1247,6 @@ siliconslow.com
 sillyscrew.com
 simplenaming.com
 simplesidewalk.com
-simplisticstem.com
 simulateswing.com
 sincerebuffalo.com
 sincerepelican.com
@@ -1299,6 +1298,7 @@ sophisticatedstove.com
 soresidewalk.com
 soretrain.com
 sortstructure.com
+sortsummer.com
 soulclicking.com
 soundstocking.com
 sowlettuce.com
@@ -1344,7 +1344,6 @@ stakingshock.com
 stakingsmile.com
 staleshow.com
 stalesummer.com
-stampknot.com
 starkscale.com
 startercost.com
 statshunt.com
@@ -1388,6 +1387,7 @@ stretchsister.com
 stretchsneeze.com
 stretchsquirrel.com
 stripedbat.com
+strivesidewalk.com
 strivesquirrel.com
 strokesystem.com
 strongercity.com
@@ -1557,7 +1557,6 @@ vibrantsundown.com
 vibrantvale.com
 victoriousrequest.com
 victoryideas.com
-virtualvincent.com
 vividcanopy.com
 vividfrost.com
 vividmeadow.com
@@ -1626,6 +1625,7 @@ zestyrover.com
 zestywire.com
 zigzagcabin.com
 zipperxray.com
+zippywind.com
 zipthelake.com
 zlp6s.pw
 zonewedgeshaft.com
